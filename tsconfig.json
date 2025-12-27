@@ -19,7 +19,11 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@atoms/*": ["./src/shared/ui/atoms/*"],
+      "@molecules/*": ["./src/shared/ui/molecules/*"],
+      "@organisms/*": ["./src/shared/ui/organisms/*"],
+      "@tokens/*": ["./src/shared/ui/tokens/*"]
     }
   },
   "include": [
