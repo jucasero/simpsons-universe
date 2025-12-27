@@ -1,3 +1,11 @@
+export interface CharacterList {
+  count: number;
+  next: string | null;
+  prev: string | null;
+  pages: number;
+  results: Character[];
+}
+
 export interface Character {
   id: number;
   age: number;
@@ -11,6 +19,6 @@ export interface Character {
 }
 
 export interface CharacterRepository {
-  getAll(): Promise<Character[]>;
+  getAll(): Promise<CharacterList | null>;
   getById(id: string): Promise<Character | null>;
 }
